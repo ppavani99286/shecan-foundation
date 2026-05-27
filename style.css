@@ -290,34 +290,111 @@ footer{
   }
 }
 
-/* Responsive */
+/* Mobile Responsive */
 
 @media(max-width:900px){
 
+  nav{
+
+    flex-direction:column;
+    padding:20px 5%;
+    gap:15px;
+
+  }
+
+  .logo{
+
+    font-size:28px;
+
+  }
+
   nav ul{
-    display:none;
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+
+  }
+
+  nav ul li{
+
+    list-style:none;
+
+  }
+
+  nav ul li a{
+
+    font-size:14px;
+
   }
 
   .hero{
+
     flex-direction:column;
     text-align:center;
-    padding-top:120px;
+    padding-top:180px;
+    padding-bottom:80px;
+
   }
 
   .hero-content h1{
-    font-size:42px;
+
+    font-size:40px;
+    line-height:1.3;
+
+  }
+
+  .hero-content p{
+
+    font-size:16px;
+
   }
 
   .hero-image img{
-    width:320px;
+
+    width:280px;
     margin-top:40px;
+
+  }
+
+  .section-title{
+
+    font-size:34px;
+
   }
 
   .join h1{
-    font-size:36px;
+
+    font-size:34px;
+
+  }
+
+  .impact-container,
+  .program-container,
+  .testimonial-container,
+  .mission-grid{
+
+    grid-template-columns:1fr;
+
+  }
+
+  .contact-form,
+  .volunteer-form form{
+
+    width:100%;
+
+  }
+
+  footer{
+
+    padding:50px 5%;
+
   }
 
 }
+
+
 
 /* Testimonials */
 
